@@ -51,7 +51,9 @@ include '../includes/header.php';
         <form method="POST">
             <div class="form-group">
                 <label>Username</label>
-                <input type="text" name="username" value="<?= htmlspecialchars($_POST['username'] ?? '') ?>" placeholder="Enter username" required autofocus>
+                <input type="text" name="username"
+                       value="<?= htmlspecialchars($_POST['username'] ?? '') ?>"
+                       placeholder="Enter username" required autofocus>
             </div>
             <div class="form-group">
                 <label>Password</label>
@@ -59,6 +61,8 @@ include '../includes/header.php';
             </div>
             <button type="submit" class="btn btn-black" style="width:100%;">Sign In</button>
         </form>
+
+        <p class="form-footer">Don't have an account? <a href="register.php">Register</a></p>
     </div>
 </div>
 
